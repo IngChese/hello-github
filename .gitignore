@@ -1,0 +1,5 @@
+﻿# 忽略规则
+Thumbs.db
+desktop.ini
+.vscode/
+*.log
